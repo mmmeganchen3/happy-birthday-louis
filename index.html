@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section id="lock" class="screen active">
+  <div class="lock-inner">
+    <p class="lock-hint">給 Louis Chen</p>
+    <h1 class="lock-title">Happy Birthday</h1>
+    <p class="lock-sub">輸入只有我們知道的四位數字</p>
+    <div class="dots" id="dots">
+      <span class="dot"></span><span class="dot"></span>
+      <span class="dot"></span><span class="dot"></span>
+    </div>
+    <div class="keypad" id="keypad">
+      <button data-k="1">1</button><button data-k="2">2</button><button data-k="3">3</button>
+      <button data-k="4">4</button><button data-k="5">5</button><button data-k="6">6</button>
+      <button data-k="7">7</button><button data-k="8">8</button><button data-k="9">9</button>
+      <button class="ghost" data-k="del">←</button><button data-k="0">0</button><span></span>
+    </div>
+    <p class="lock-error" id="lockError">&nbsp;</p>
+  </div>
+</section>
+
+<main id="card" class="screen">
+  <button id="musicBtn" class="music-btn" aria-label="音樂開關">
+    <span class="music-icon"></span>
+  </button>
+
+  <header class="hero">
+    <p class="hero-eyebrow">2020 &mdash; 2026</p>
+    <h1 class="hero-title">Happy Birthday</h1>
+    <p class="hero-name">Louis Chen</p>
+  </header>
+
+  <section class="reel-wrap">
+    <div class="reel" id="reel"></div>
+    <div class="reel-progress"><span id="reelBar"></span></div>
+  </section>
+
+  <section class="envelope-section">
+    <p class="env-hint" id="envHint">點開信封</p>
+    <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="打開信封">
+      <div class="env-back"></div>
+      <div class="env-letter"></div>
+      <div class="env-front"></div>
+      <div class="env-flap"></div>
+      <div class="env-seal">L</div>
+    </div>
+  </section>
+
+  <section class="letter" id="letter" aria-hidden="true">
+    <div class="letter-paper">
+      <p class="l-greet">Dear 把餔，生日快樂</p>
+
+      <p>2020 到 2026，整整六年的時間，把照片重新翻過一遍，腦海裡浮現了好多畫面，也想起了好多事情。</p>
+      <p>原來，我們真的一起累積了好多好多回憶！</p>
+
+      <p>前四年，我們一起創業，還記得那時候的我，幾乎什麼都沒多想，就義無反顧地跟著你踏進服飾業。</p>
+      <p>剛開始其實很挫折，面對一個完全陌生的領域，我根本不知道該從哪裡開始，而你又是一個很嚴格的老師，完全沒有打算讓我輕鬆。從認識服飾、學習拍攝、美感、行銷、管理到經營，每一步都是你帶著我走。這一路上，我們一起大笑過、大吵過、大哭過，也一起磨合、一起感動。</p>
+      <p>現在回頭看，能夠一路牽著彼此的手走過每一個難關，我想⋯⋯真的就是因為愛吧！</p>
+
+      <p>你常常問我：「妳到底為什麼愛我？」說真的，如果只用一句話回答，根本沒有辦法形容對你的愛。</p>
+
+      <p>你是一個很有原則的人，不管遇到什麼事情，心裡都有一條很清楚的底線。而我剛好完全相反，我總是充滿衝勁，想到就做，很多想法和行動都會打破你的原則，甚至讓你抓狂。可是也因為這樣，我們才能在一次次碰撞中，創造出很多意想不到的結果。無論是好的，還是不好的，我們都沒有逃避，而是一起經歷、一起承擔。我很喜歡你的原則，它讓每一次想往前衝的我，多了一份思考，也讓曾經那個不計代價、不顧後果、只知道往前衝的我，慢慢變得更沉穩、更內斂。直到現在才發現，我的個性，早就融合了你一部分的樣子。</p>
+
+      <p>你是一個很內向的人，但只有在我面前，你才會毫無保留地做自己。那些只有我知道的反差，讓我們的生活多了好多驚喜，也多了好多只有彼此才懂的樂趣。</p>
+
+      <p>你也是一個極度愛貓的人，因為你，六年的生活裡，我們多了三個想用一輩子守護的小寶寶。你擁有很多人沒有的上進心，對自己的能力、專業和技術，始終抱持著高度的責任感，從來不願意將就。這六年，有你在身邊，就像身旁多了一本百科全書。</p>
+
+      <p>你是我最好的老師，也是我最好的夥伴。每當我卡關的時候，你總能陪著我找到答案，讓原本困難的事情，最後都能迎刃而解。你很嚴格，所以也從來沒有放過身邊的我，但我知道，那不是苛刻，而是因為你始終相信我。</p>
+
+      <p>謝謝你，在我什麼都還不會的時候，就願意相信我的天賦，也相信我的執著。因為你的支持還有信任，我慢慢發現自己對影像的熱忱、對市場的敏銳度，也越來越喜歡分析、喜歡學習、喜歡挑戰新的事物。</p>
+
+      <p class="l-em">更重要的是，你讓我開始相信，原來我真的做得到。</p>
+
+      <p>謝謝你陪我走過人生最重要的六年，謝謝你讓我成為現在的我。未來還有很多不知道的挑戰，也還有好多夢想等著我們一起探索和完成。希望接下來的每一年，我們都能像現在一樣，一起笑、一起努力、一起成長，也一起慢慢變老。</p>
+
+      <p class="l-end">生日快樂，我的把餔，<br>謝謝你，出現在我的生命裡！</p>
+      <p class="l-sign">愛你啾啾哺哺</p>
+    </div>
+  </section>
+
+  <footer class="foot">08.06</footer>
+</main>
+
+<audio id="bgm" loop preload="auto" src="assets/audio/bgm.mp3"></audio>
+<script src="app.js"></script>
+</body>
+</html>
